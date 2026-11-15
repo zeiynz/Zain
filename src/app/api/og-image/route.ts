@@ -1,5 +1,5 @@
 const PREVIEW_HOSTS = new Set([
-    "launchfast-site.pages.dev",
+    "codetolaunch.pages.dev",
     "clyveai.vercel.app",
     "grow.google",
 ])

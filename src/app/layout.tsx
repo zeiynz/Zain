@@ -9,18 +9,18 @@ import { Footer } from "@/components/layout/footer";
 
 import "./globals.css";
 
-const siteUrl = "https://zain.dev";
+const siteUrl = "https://zeiyn.vercel.app/";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
 
   title: {
-    default: "Zain S.",
+    default: "Zain S",
     template: "%s — Zain",
   },
 
   description:
-    "Zain is a founder and builder creating thoughtful software products, businesses, and experiments.",
+    "From Engineer to Founder.",
 
   applicationName: "Zain",
   authors: [{ name: "Zain", url: siteUrl }],
@@ -47,17 +47,17 @@ export const metadata: Metadata = {
     type: "website",
     url: "/",
     siteName: "Zain",
-    title: "Zain S.",
+    title: "Zain S",
     description:
-      "Founder and builder creating thoughtful software products, businesses, and experiments.",
+      "From Engineer to Founder.",
     locale: "en_US",
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Zain S.",
+    title: "Zain S",
     description:
-      "Founder and builder creating thoughtful software products, businesses, and experiments.",
+      "From Engineer to Founder.",
   },
 
   category: "technology",

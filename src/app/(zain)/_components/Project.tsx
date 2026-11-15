@@ -9,10 +9,10 @@ type Project = {
 
 const projects: Project[] = [
     {
-        title: "Launch Fast",
-        description: "A Next.js SaaS starter built to ship faster.",
+        title: "Code To Launch",
+        description: "The foundation to take your SaaS from concept to production.",
         year: "2026",
-        href: "https://launchfast-site.pages.dev/",
+        href: "https://codetolaunch.pages.dev/",
     },
     {
         title: "ClyveAI",
