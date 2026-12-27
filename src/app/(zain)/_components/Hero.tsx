@@ -1,13 +1,15 @@
+
 "use client"
 
 import { TextShimmer } from "@/components/ui/text-shimmer"
 import Project from "./Project"
 import Experience from "./Experience"
 import HowIWork from "./HowIWork"
+import { Contact } from "./Contact"
 
 export default function Hero() {
     return (
-        <main className="mx-auto w-full max-w-3xl px-6 py-16 sm:px-8 sm:py-24">
+        <main className="mx-auto w-full max-w-3xl px-6 py-12 sm:px-8 sm:py-20">
             {/* Hero */}
             <section className="animate-in fade-in duration-700">
                 <div className="flex items-start justify-between gap-8">
@@ -26,11 +28,8 @@ export default function Hero() {
                     </p>
                 </div>
 
-                <div className="mt-10 max-w-xl space-y-4 text-[15px] leading-7 sm:text-base">
-                    <TextShimmer
-                        as="p"
-                        duration={4}
-                    >
+                <div className="mt-8 max-w-xl space-y-4 text-[15px] leading-7 sm:text-base">
+                    <TextShimmer as="p" duration={4}>
                         I build products and businesses by solving real problems with software.
                     </TextShimmer>
 
@@ -42,11 +41,17 @@ export default function Hero() {
                 </div>
             </section>
 
+            {/* Projects */}
             <Project />
 
+            {/* Experience */}
             <Experience />
 
+            {/* How I Work */}
             <HowIWork />
+
+            {/* Contact */}
+            <Contact />
         </main>
     )
 }

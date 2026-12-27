@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "dev-anomaly": {
+      "commit": "31a895c1988bac7d1525421b2efa03239b8c8620",
+      "computedHash": "45b8f4c46e008a4e113c5c3986f6d33a27dc1fa5f60c80f16c555681a14e6811",
+      "skillPath": "skills/dev-anomaly/SKILL.md",
+      "source": "zeiynz/dev-anomaly",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

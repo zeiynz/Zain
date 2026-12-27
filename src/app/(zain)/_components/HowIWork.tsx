@@ -6,10 +6,10 @@ export default function HowIWork() {
             {/* About */}
             <section
                 id="about"
-                className="mt-20 grid gap-10 animate-in fade-in duration-700 delay-300 sm:grid-cols-2"
+                className="mt-16 grid gap-8 animate-in fade-in duration-700 delay-300 sm:grid-cols-2 sm:gap-10"
             >
                 <div>
-                    <h2 className="mb-4 text-sm font-medium">
+                    <h2 className="mb-3 text-sm font-medium">
                         How I work
                     </h2>
 
@@ -23,7 +23,7 @@ export default function HowIWork() {
                 </div>
 
                 <div>
-                    <h2 className="mb-4 text-sm font-medium">
+                    <h2 className="mb-3 text-sm font-medium">
                         Favorite tools and stack
                     </h2>
 

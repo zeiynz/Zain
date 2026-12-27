@@ -17,9 +17,9 @@ export default function ExperienceSection() {
             {/* Work / Experience */}
             <section
                 id="experience"
-                className="mt-24 animate-in fade-in slide-in-from-bottom-2 duration-700 delay-200"
+                className="mt-16 animate-in fade-in slide-in-from-bottom-2 duration-700 delay-200"
             >
-                <h2 className="mb-8 text-sm font-medium">
+                <h2 className="mb-4 text-sm font-medium">
                     Work / Experience
                 </h2>
 
@@ -27,7 +27,7 @@ export default function ExperienceSection() {
                     {experience.map((item) => (
                         <div
                             key={`${item.company}-${item.period}`}
-                            className="grid gap-4 py-6 first:pt-0 sm:grid-cols-[1fr_auto] sm:gap-8"
+                            className="grid gap-3 py-4 first:pt-0 sm:grid-cols-[1fr_auto] sm:gap-8"
                         >
                             <div>
                                 <div className="flex items-baseline gap-2 text-sm">
